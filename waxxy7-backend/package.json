@@ -1,0 +1,10 @@
+{
+  "name": "waxxy-backend",
+  "version": "1.0.0",
+  "description": "Waxxy - Wanangwa's AI Assistant (Free Gemini Version)",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
